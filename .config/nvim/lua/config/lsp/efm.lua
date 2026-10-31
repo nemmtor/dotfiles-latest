@@ -4,9 +4,13 @@ local prettier = require("efmls-configs.formatters.prettier")
 local fixjson = require("efmls-configs.formatters.fixjson")
 local shellcheck = require("efmls-configs.linters.shellcheck")
 local shfmt = require("efmls-configs.formatters.shfmt")
+-- Lint on open too, not only after edits; the yaml.github filetype scopes it to workflows.
+local actionlint = vim.tbl_extend("force", require("efmls-configs.linters.actionlint"), { lintAfterOpen = true })
+local hadolint = require("efmls-configs.linters.hadolint")
 
 local languages = {
   css = { prettier },
+  dockerfile = { hadolint },
   fish = { fish_indent },
   html = { prettier },
   javascript = { prettier },
@@ -18,6 +22,9 @@ local languages = {
   sh = { shellcheck, shfmt },
   typescript = { prettier },
   typescriptreact = { prettier },
+  yaml = { prettier },
+  ["yaml.docker-compose"] = { prettier },
+  ["yaml.github"] = { prettier, actionlint },
 }
 
 vim.lsp.config("efm", {

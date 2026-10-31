@@ -97,6 +97,16 @@
       "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
       "installedAt": "2026-10-30T21:50:59.920Z",
       "updatedAt": "2026-10-30T21:50:59.920Z"
+    },
+    "guideme": {
+      "source": "SemyonSinchenko/sem-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/SemyonSinchenko/sem-skills.git",
+      "commit": "ae17763c0d3c931b29353b0c99e807408069d914",
+      "skillPath": "guideme/SKILL.md",
+      "skillFolderHash": "a3a30e9bd0b6018b4ff96fbb5db3377426584813",
+      "installedAt": "2026-11-30T08:45:46.669Z",
+      "updatedAt": "2026-11-30T08:45:46.669Z"
     }
   },
   "dismissed": {

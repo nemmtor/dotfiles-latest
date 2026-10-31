@@ -2,12 +2,16 @@ require("mason").setup({})
 
 local registry = require("mason-registry")
 local tools = {
+  "actionlint",
   "bash-language-server",
+  "docker-language-server",
+  "dockerfile-language-server",
   "efm",
   "eslint-lsp",
   "fish-lsp",
   "fixjson",
   "graphql-language-service-cli",
+  "hadolint",
   "js-debug-adapter",
   "json-lsp",
   "lua-language-server",
@@ -21,6 +25,7 @@ local tools = {
   "tailwindcss-language-server",
   "typescript-language-server",
   "vim-language-server",
+  "yaml-language-server",
 }
 
 -- The registry must be downloaded before get_package works on first start.
